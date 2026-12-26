@@ -15,7 +15,7 @@ import { commandModes } from '../command-result.ts'
 import { installNewSideConversation } from './NewSideConversation.tsx'
 
 export const name = 'dsh-sidechain'
-export const inject = ['slots', 'sessions', 'locale', 'sidebarRight', 'sidebarRightTabs', 'remote', 'remote.commands', 'uiConversation']
+export const inject = ['slots', 'sessions', 'locale', 'sidebarRight', 'sidebarRightTabs', 'remote', 'remote:commands', 'uiConversation']
 
 export function apply(ctx: Context): void {
   ctx.effect(() => ctx.locale.register(NS, { zh, en }), 'dsh-sidechain: dictionaries')
